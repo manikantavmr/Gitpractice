@@ -1,0 +1,36 @@
+# Logs 
+
+*.log 
+
+# Environment Variables 
+
+.env 
+
+# Terraform 
+
+.terraform/ 
+
+*.tfstate 
+
+*.tfstate.backup 
+
+# Python 
+
+__pycache__/ 
+
+*.pyc 
+
+# Node.js 
+
+node_modules/ 
+
+# IDE 
+
+.vscode/ 
+
+.idea/ 
+
+# Temporary Files 
+
+*.tmp
+ 
