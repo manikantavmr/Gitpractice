@@ -6,11 +6,10 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-   
-    env:
-      LOCATION: ${{vars.AZURE_LOCATION}}
-      CLIENT_SECRET: ${{secrets. AZURE_CLIENT-SECRET}}
-
 steps:
--uses: actions/checkout@v4
--run: echo "DEPLOYING to $LOCATION"
+  - name: Use Azure secret
+    env:
+      AZURE_CLIENT_SECRET: ${{ secrets.AZURE_CLIENT_SECRET }}
+    run: |
+      # Use the env variable in your commands (GitHub will mask its value in logs)
+      echo "Secret is set (length: ${#AZURE_CLIENT_SECRET})"
