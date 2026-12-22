@@ -1,0 +1,16 @@
+name: Azure Development
+
+on:
+  push:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+   
+    env:
+      LOCATION: ${{vars.AZURE_LOCATION}}
+      CLIENT_SECRET: ${{secrets. AZURE_CLIENT-SECRET}}
+
+steps:
+-uses: actions/checkout@v4
+-run: echo "DEPLOYING to $LOCATION"
