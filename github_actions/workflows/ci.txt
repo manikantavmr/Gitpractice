@@ -1,0 +1,4 @@
+This file is created for learning CI automation.
+
+The CI pipeline is a sequence of automated the steps and validate the code whenever  changes are made.
+ 
